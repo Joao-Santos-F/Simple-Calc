@@ -1,0 +1,26 @@
+{
+  "resultadoCalculado": [
+    {
+      "n1": 5,
+      "n2": 5,
+      "operacao": "soma",
+      "resultado": "10.00",
+      "id": "ueLSrgY3ux0"
+    },
+    {
+      "n1": 5,
+      "n2": 5,
+      "operacao": "soma",
+      "resultado": "10.00",
+      "id": "QMI3_47z54M"
+    },
+    {
+      "n1": 5,
+      "n2": 5,
+      "operacao": "multiplicacao",
+      "resultado": "25.00",
+      "id": "gu-Ov1wBfso"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
